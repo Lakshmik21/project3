@@ -1,0 +1,6 @@
+{
+  "name": "Bento Analytics Dashboard",
+  "description": "A high-performance web analytics dashboard structured in a modern bento grid layout with traffic generators, conversion funnels, and Gemini-powered roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
